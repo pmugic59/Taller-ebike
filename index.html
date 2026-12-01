@@ -1207,53 +1207,75 @@
     const photoDialog = document.getElementById("photoDialog");
     let activePhotoRef = "";
     function openPhoto(ref, itemName) {
-      activePhotoRef = ref;
-      document.getElementById("photoTitle").textContent = itemName || "Referencia de foto";
-      document.getElementById("photoRefText").textContent = `Referencia registrada: ${ref}`;
-      const img = document.getElementById("photoImg");
-      if (photoMap[ref]) {
-        img.src = photoMap[ref];
-        img.style.display = "block";
-      } else {
-        img.removeAttribute("src");
-        img.style.display = "none";
+  activePhotoRef = ref;
+  document.getElementById("photoTitle").textContent = itemName || "Referencia de foto";
+  document.getElementById("photoRefText").textContent = `Referencia registrada: ${ref}`;
+  const img = document.getElementById("photoImg");
+  const vid = document.getElementById("photoVideo");
+  const saved = photoMap[ref];
+
+  img.removeAttribute("src");
+  img.style.display = "none";
+  if (vid) {
+    vid.pause();
+    vid.removeAttribute("src");
+    vid.style.display = "none";
+  }
+
+  if (saved && saved.startsWith("data:video/") && vid) {
+    vid.src = saved;
+    vid.style.display = "block";
+  } else if (saved) {
+    img.src = saved;
+    img.style.display = "block";
+  }
+  photoDialog.showModal();
+}
+
+document.getElementById("photoFileInput").addEventListener("change", e => {
+  const file = e.target.files?.[0];
+  if (!file || !activePhotoRef) return;
+  const reader = new FileReader();
+
+  if (file.type.startsWith("video/")) {
+    reader.onload = () => {
+      photoMap[activePhotoRef] = reader.result;
+      savePhotoMap();
+      openPhoto(activePhotoRef, document.getElementById("photoTitle").textContent);
+      renderItems();
+    };
+    reader.readAsDataURL(file);
+    return;
+  }
+
+  reader.onload = () => {
+    const tempImg = new Image();
+    tempImg.onload = () => {
+      const maxSide = 1280;
+      let { width, height } = tempImg;
+      if (width > maxSide || height > maxSide) {
+        if (width > height) {
+          height = Math.round((height * maxSide) / width);
+          width = maxSide;
+        } else {
+          width = Math.round((width * maxSide) / height);
+          height = maxSide;
+        }
       }
-      photoDialog.showModal();
-    }
-    document.getElementById("photoFileInput").addEventListener("change", e => {
-      const file = e.target.files?.[0];
-      if (!file || !activePhotoRef) return;
-      const reader = new FileReader();
-      reader.onload = () => {
-        const tempImg = new Image();
-        tempImg.onload = () => {
-          const maxSide = 1280;
-          let { width, height } = tempImg;
-          if (width > maxSide || height > maxSide) {
-            if (width > height) {
-              height = Math.round((height * maxSide) / width);
-              width = maxSide;
-            } else {
-              width = Math.round((width * maxSide) / height);
-              height = maxSide;
-            }
-          }
-          const canvas = document.createElement("canvas");
-          canvas.width = width;
-          canvas.height = height;
-          canvas.getContext("2d").drawImage(tempImg, 0, 0, width, height);
-          const compressed = canvas.toDataURL("image/jpeg", 0.78);
-          photoMap[activePhotoRef] = compressed;
-          savePhotoMap();
-          const img = document.getElementById("photoImg");
-          img.src = compressed;
-          img.style.display = "block";
-          renderItems();
-        };
-        tempImg.src = reader.result;
-      };
-      reader.readAsDataURL(file);
-    });
+      const canvas = document.createElement("canvas");
+      canvas.width = width;
+      canvas.height = height;
+      canvas.getContext("2d").drawImage(tempImg, 0, 0, width, height);
+      const compressed = canvas.toDataURL("image/jpeg", 0.78);
+      photoMap[activePhotoRef] = compressed;
+      savePhotoMap();
+      openPhoto(activePhotoRef, document.getElementById("photoTitle").textContent);
+      renderItems();
+    };
+    tempImg.src = reader.result;
+  };
+  reader.readAsDataURL(file);
+});
     document.getElementById("closePhotoBtn").addEventListener("click", () => photoDialog.close());
 
     document.getElementById("searchInput").addEventListener("input", renderItems);
