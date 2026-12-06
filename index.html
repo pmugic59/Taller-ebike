@@ -1,0 +1,2013 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Taller eBike — Giant Trance X + 2</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Taller eBike" />
+  <meta name="theme-color" content="#0284c7" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwMjg0YzciLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxOCIgY3k9IjQzIiByPSIxMCIvPjxjaXJjbGUgY3g9IjQ2IiBjeT0iNDMiIHI9IjEwIi8+PHBhdGggZD0iTTE4IDQzaDEzbDktMTVIMjZsLTggMTV6bTEzIDBsLTUtMTVtLTMgMGg2bTExIDBsNiAxNW0tNy0xOWg1Ii8+PC9nPjwvc3ZnPg==" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAF50lEQVR4nO3dQVIbyRaFYQE99Roc4U3AqtgAU7MBb8p4E0R4DR4T9KSrUZRFKTOr8t6TJ/8v4g264zWVZP26KhVC3Nx+//l+AkzcZi8AOBJBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBwwpBm3t7esheQqh/sheAdrPFWoKgRRFrGy45YGWaCd1z4t09v3T72qjDhIYVgoaVaS45nHHJ84GghV0Klbsf27jkEFUzdYn8A0HDyjSXHCUTb2vScZ06BiY0rBD0Gabw+Ah6MDzotk1zDb3X29NDWkwldzEy16eEoFfunl9SboMddczZwyboYD0fLNyPJugqNdMvM66ZpzRB78BE1EPQF2xdRxOxNm7bmZr1gUfQA7l7fpn22rgUlxxiSoLNurU4AoK+ICKWiEk7490Ogu5stqCyEfRKy3TOiJbLjst4UXhmlJhrzBY9QQ9qtlBLEfR/RgpkpLVGI+idouNqOd5MD4ChXxTWnKita91RTvjedR61X8pubr//fM9eRKkjw1tO2BFfM+qecqZRAh8i6OyTWaLnCVf6/tXDlr6Gfnt6SD+Z2Scw+/tfUzgnWySDVts05d8lzKJ2jhZyQSttUubHcSntwxa1dUoFrbY5WUbbB6X1SgSt+vR1vqaoyw7FfSihcg7Tg1bYhC0164u8T6wq+3tI/cFK1D3gI0LrPaGjQ+j5g6bM92EP+ZPC2s066ocovd6ymT3V1s73V21t16RdcrS+VbP1kR91OVB7nKxgSo/buudZ31dK0LXfrMovh45ya67HXrWcg4yow4NuiTn6mBF6x9xrAKhHnX6XY8uoMV87pspkbl2HwrPlZ0KDVn37YuQljUrMkceLHCqSE/qok5NxebMlOubetzQVJ3VY0DWvqiOtj9frweQymVuPHzWlJSf0EUo2cPTLjBLZwUcLCTp6Oh/xA5Sj9Ix5tP2KeGDbTuhrZvi1qRnJBB05bUo/ELHF7z/vf/2vh5r1RbzfReXSRiboI2ROxK14a8JWCWNU3YOOiuz18b5oMvYIpjTWa/+/np9Xt/6+o55J1nr3IDGh90b2+nh/8d/vPUkl66o9xhEPtL379dkaPtvHUgrPLkO+ffTctZPw+8/76euXm///WfGFWmQI1x6Ar4/3p28/fgWt5ngSE7pV6UTp9XTa+nXP/zulmBd7J3WmoYMencJTtBuCTkLMfRA0rBA0rAwddOmr8fO7HEdq/bpZdxFKjzvyXY7hb9t9+/Fr81X53pOjeJtvj977lU1iQu+N5rOTEBFz7ZQ+IpiR96u37hM66s+PZU2W5W5Fyb3bkjXOsl+9DH/JoWIJ5FLYoz+Nj0QmaLU/49s6JaPiddmvo0lcQwNHCQla6Vd0SmT/Qi/71Y4JDSthQY8ydVSmDfvVRnJCq38ipxr260No0KofH1V7vKhpw37Vk5zQi6iTpDhpWrBfCUGrfRyr2uff7T3e7PuV9qeRWz/B3+X4tbLXm338Uql/6zvj84lH/kxk9us6mR9916j9+4HK13wRZtqv1Al9Oo2xeQrTecF+bUu/y6EUyyVq61Nbz1r2+tIn9Dml6ZN9YkqwX39Ln9DnVDZFZR3XqKxTZR2nk1jQp1P+5mQfv1b2erOPvyZ1ybEW+ZSqdmJasF/iQS9G+LMOSmberyGCXhx5otRPzBFm3K+hgl5TfceXqhn2a+iggTW5uxzAHgQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNKwQNK/8CnrGnUOmX20cAAAAASUVORK5CYII=" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --card: #ffffff;
+      --card-2: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-bg: #e0f2fe;
+      --border: #cbd5e1;
+      --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 48px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 16px;
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    h1 { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+    .sub { color: var(--muted); font-size: 0.84rem; margin-top: 2px; }
+    .stats { display: flex; gap: 8px; flex-wrap: wrap; font-size: 0.78rem; }
+    .pill {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      color: var(--text);
+      font-weight: 500;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    @media (min-width: 720px) {
+      .controls { grid-template-columns: 2fr 1fr 1fr 1fr auto; }
+    }
+    input, select, textarea, button {
+      font: inherit;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    input::placeholder, textarea::placeholder { color: #94a3b8; }
+    button {
+      cursor: pointer;
+      background: var(--text);
+      color: #ffffff;
+      font-weight: 600;
+      border: 1px solid var(--text);
+    }
+    button.secondary {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    button.small { padding: 6px 10px; font-size: 0.8rem; border-radius: 8px; }
+    main { max-width: 1180px; margin: 16px auto 0; padding: 0 16px; }
+    .toolbar {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.84rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 680px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1020px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+    .item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: var(--shadow);
+    }
+    .card-thumb-wrap {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      position: relative;
+    }
+    .card-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .card-thumb-empty {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+      padding: 12px;
+    }
+    .photo-count-badge {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(15, 23, 42, 0.82);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .item-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .item-title { font-weight: 700; font-size: 1rem; margin: 0; color: var(--text); }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+    .badge {
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .badge.type-Instalada { color: #15803d; background: #f0fdf4; border-color: #bbf7d0; }
+    .badge.type-Repuesto { color: #b45309; background: #fffbeb; border-color: #fde68a; }
+    .badge.type-Herramienta { color: #0369a1; background: #f0f9ff; border-color: #bae6fd; }
+    .notes { font-size: 0.85rem; line-height: 1.44; color: #334155; margin: 0; }
+    .photos { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .photo-tag {
+      font-size: 0.74rem;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      padding: 4px 8px;
+      border-radius: 7px;
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 500;
+    }
+    .photo-tag.has-img {
+      background: #f0fdf4;
+      border-color: #86efac;
+      color: #166534;
+    }
+    .item-actions {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+    dialog {
+      width: min(580px, 94vw);
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.2);
+    }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.45); }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .form-grid .full { grid-column: 1 / -1; }
+    label { display: flex; flex-direction: column; gap: 4px; font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+    .help-hint { font-size: 0.74rem; font-weight: 400; color: var(--muted); }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+    .photo-preview-box {
+      margin-top: 10px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+    .photo-preview-box img {
+      max-width: 100%;
+      max-height: 340px;
+      border-radius: 8px;
+      display: none;
+      margin: 10px auto 0;
+    }
+    .gallery-strip {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .gallery-chip {
+      font-size: 0.76rem;
+      padding: 4px 9px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .gallery-chip.active {
+      background: var(--text);
+      color: #ffffff;
+      border-color: var(--text);
+    }
+    .file-label-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      border-radius: 8px;
+      font-weight: 600;
+      position: relative;
+      overflow: hidden;
+    }
+    .file-label-btn input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      width: 100%;
+      height: 100%;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div>
+        <h1 style="display:flex; align-items:center; gap:8px;">
+          <span aria-hidden="true" style="display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:8px; background:#0284c7; color:#ffffff; flex-shrink:0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/>
+              <path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"/>
+            </svg>
+          </span>
+          <span>Giant Trance X + 2</span>
+        </h1>
+        <div class="sub">Inventario de taller · fotos desde <code>fotos/</code></div>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="controls">
+      <input id="searchInput" type="search" placeholder="Buscar por pieza, código, nota, rodamiento, par o foto (IMG_...)..." />
+      <select id="catFilter"><option value="">Todas las categorías</option></select>
+      <select id="typeFilter">
+        <option value="">Todos los tipos</option>
+        <option value="Instalada">Instalada</option>
+        <option value="Repuesto">Repuesto</option>
+        <option value="Herramienta">Herramienta</option>
+      </select>
+      <select id="sortFilter">
+        <option value="name-asc">Orden: Nombre (A → Z)</option>
+        <option value="name-desc">Orden: Nombre (Z → A)</option>
+        <option value="cat-asc">Orden: Categoría + Nombre</option>
+        <option value="no-photo-first">Orden: Sin foto primero</option>
+        <option value="photo-first">Orden: Con foto primero</option>
+        <option value="original">Orden: Original del inventario</option>
+      </select>
+      <button id="addBtn">+ Añadir</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <span id="saveStatus" style="color:var(--muted);">Listo · admite varias fotos por ficha (incluso repetidas)</span>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <label class="file-label-btn">
+          Importar JSON
+          <input id="importFileInput" type="file" accept=".json,application/json,text/plain,*/*" />
+        </label>
+        <button type="button" class="secondary small" id="exportBtn">Exportar JSON</button>
+        <button type="button" class="secondary small" id="ioTextBtn">Copiar / Pegar JSON</button>
+        <button type="button" class="secondary small" id="resetBtn">Restaurar base</button>
+      </div>
+    </div>
+    <div id="ioStatusBanner" style="display:none; background:var(--card-2); border:1px solid var(--accent); border-radius:12px; padding:10px 14px; margin-bottom:14px; font-size:0.85rem;"></div>
+    <section id="ioPanel" style="display:none; background:var(--card); border:1px solid var(--accent); border-radius:14px; padding:14px; margin-bottom:14px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+        <h2 style="margin:0; font-size:1rem;">Copiar o pegar JSON manualmente</h2>
+        <span id="ioFeedback" style="font-size:0.8rem; color:var(--accent);"></span>
+      </div>
+      <p style="font-size:0.82rem; color:var(--muted); margin:6px 0 10px;">
+        Selecciona o pega el JSON dentro del cuadro de texto, o usa los botones inferiores.
+      </p>
+      <textarea id="ioTextarea" rows="10" style="width:100%; font-family:monospace; font-size:0.78rem; -webkit-user-select:text; user-select:text;"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="secondary small" id="selectAllIoBtn">Seleccionar todo</button>
+        <button type="button" class="secondary small" id="copyIoBtn">Copiar JSON</button>
+        <button type="button" class="small" id="applyIoBtn">Cargar este JSON</button>
+        <button type="button" class="secondary small" id="closeIoBtn">Ocultar</button>
+      </div>
+    </section>
+    <div class="grid" id="itemsGrid"></div>
+  </main>
+
+  <dialog id="editDialog">
+    <form method="dialog" id="itemForm">
+      <h2 id="dialogTitle" style="margin:0 0 12px; font-size:1.1rem;">Editar elemento</h2>
+      <div class="form-grid">
+        <label class="full">Nombre
+          <input id="fName" type="text" required />
+        </label>
+        <label>Categoría
+          <input id="fCat" type="text" required />
+        </label>
+        <label>Tipo
+          <select id="fType">
+            <option value="Instalada">Instalada</option>
+            <option value="Repuesto">Repuesto</option>
+            <option value="Herramienta">Herramienta</option>
+          </select>
+        </label>
+        <label>Código / Referencia
+          <input id="fCode" type="text" />
+        </label>
+        <label>Cantidad
+          <input id="fQty" type="number" min="0" step="1" value="1" />
+        </label>
+        <label>Precio (€)
+          <input id="fPrice" type="number" min="0" step="any" />
+        </label>
+        <label>Fecha
+          <input id="fDate" type="date" />
+        </label>
+        <label>Ubicación
+          <input id="fLoc" type="text" />
+        </label>
+        <label>Foto principal
+          <input id="fPhoto" type="text" placeholder="Ej. FOTO_PATILLA_UDH o IMG_0764" />
+        </label>
+        <label class="full">Fotos adicionales (varias, incluso repetidas)
+          <input id="fExtraPhotos" type="text" placeholder="Ej. IMG_0764, IMG_0765, FOTO_PATILLA_UDH" />
+          <span class="help-hint">Escribe todos los nombres separados por comas o espacios (sin .jpg). Se permiten nombres repetidos en la misma ficha o en otras.</span>
+        </label>
+        <div class="full" style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:2px;">
+          <input id="editCameraInput" type="file" accept="image/*" capture="environment" style="display:none;" />
+          <button type="button" class="secondary small" id="editCameraBtn">📷 Hacer foto con cámara</button>
+          <label style="font-size:0.8rem; flex-direction:row; align-items:center; gap:6px; margin:0;">
+            Nombre .jpg:
+            <input id="editCameraName" type="text" placeholder="Ej. IMG_4300" style="width:150px; padding:6px 10px;" />
+          </label>
+          <button type="button" class="secondary small" id="editDownloadCameraBtn" style="display:none;">⬇️ Descargar .jpg</button>
+          <span id="editCameraStatus" class="help-hint"></span>
+        </div>
+        <label class="full">Notas
+          <textarea id="fNotes" rows="4"></textarea>
+        </label>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="secondary" id="cancelBtn">Cancelar</button>
+        <button type="submit">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="photoDialog">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+      <h2 id="photoTitle" style="margin:0 0 6px; font-size:1.05rem;">Referencia de foto</h2>
+      <div style="display:flex; gap:6px;">
+        <button type="button" class="secondary small" id="prevPhotoBtn" title="Foto anterior" aria-label="Foto anterior">◀ Anterior</button>
+        <button type="button" class="secondary small" id="nextPhotoBtn" title="Foto siguiente" aria-label="Foto siguiente">Siguiente ▶</button>
+      </div>
+    </div>
+    <div id="photoRefText" style="font-size:0.84rem; color:var(--muted);"></div>
+    <div class="gallery-strip" id="photoGalleryStrip"></div>
+    <div class="photo-preview-box">
+      <label class="file-label-btn">
+        Adjuntar / cambiar imagen local
+        <input id="photoFileInput" type="file" accept="image/*" />
+      </label>
+      <div id="viewerCameraBar" style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; justify-content:center; margin-top:10px;">
+        <input id="viewerCameraInput" type="file" accept="image/*" capture="environment" style="display:none;" />
+        <button type="button" class="secondary small" id="viewerCameraBtn">📷 Hacer foto con cámara</button>
+        <label style="font-size:0.8rem; flex-direction:row; align-items:center; gap:6px; margin:0;">
+          Nombre .jpg:
+          <input id="viewerCameraName" type="text" placeholder="Nombre de la foto" style="width:150px; padding:6px 10px;" />
+        </label>
+        <button type="button" class="secondary small" id="viewerDownloadCameraBtn" style="display:none;">⬇️ Descargar .jpg</button>
+      </div>
+      <div id="viewerCameraStatus" class="help-hint" style="margin-top:6px;"></div>
+      <img id="photoImg" alt="Vista previa" />
+      <div id="photoMissingMsg" style="display:none; font-size:0.8rem; color:var(--muted); margin-top:8px;">
+        No se encontró en <code>fotos/</code> ni en memoria local. Sube el archivo a <code>fotos/</code> o adjúntalo aquí.
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button type="button" class="secondary" id="closePhotoBtn">Cerrar</button>
+    </div>
+  </dialog>
+
+  <script>
+    const INITIAL_DATA = {
+      "nombre": "Giant Trance X + 2",
+      "items": [
+        {
+          "cat": "Ruedas",
+          "code": "GTA-12B",
+          "date": "",
+          "id": "1796100000223",
+          "loc": "",
+          "name": "Eje pasante trasero",
+          "notes": "Etiqueta: GTA-12B, longitud 169,5 mm.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Ruedas",
+          "code": "",
+          "date": "",
+          "id": "1796100000222",
+          "loc": "",
+          "name": "Eje pasante delantero",
+          "notes": "Eje con marca Fox X (probable Kabolt-X 110, que es el que indica la ficha para la horquilla).",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "",
+          "date": "",
+          "id": "1796100000221",
+          "loc": "",
+          "name": "Cuerpo de rueda libre",
+          "notes": "Shimano Micro Spline, del buje trasero. Según la ficha: Micro-Spline Drive Body. Rodamiento 6802RS registrado en alojamiento estriado/roscado (IMG_3430).",
+          "photo": "IMG_3430",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Asistencia al pedaleo",
+          "code": "",
+          "date": "",
+          "id": "1796100000220",
+          "loc": "",
+          "name": "Sensor de velocidad",
+          "notes": "Cableado visible en vaina trasera (IMG_2855 a IMG_2857). Conector circular de 3 pines con junta amarilla en carcasa izquierda del motor, cables rojo/azul/negro (IMG_2975, IMG_2981 a IMG_2983).",
+          "photo": "IMG_2975",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Asistencia al pedaleo",
+          "code": "241-YHDU15-06S",
+          "date": "",
+          "id": "1796100000219",
+          "loc": "",
+          "name": "Motor",
+          "notes": "Ficha Giant: Giant SyncDrive Pro2 85Nm, PedalPlus 6-Sensor technology. Etiquetas reales (IMG_2977 a IMG_2979, IMG_2985, IMG_2988, IMG_3001): P.NO: 241-YHDU15-06S | ID: MYQRA23X24000248 | QR secundarios: X2YB1 / 0011373 y X2YA1 / 0011373. Carcasa SYNC-DRIVE / POWERED BY YAMAHA, guía de cableado con marcas 38/36/34/32 (IMG_2994), anclaje con marca TORQUE-15Nm (IMG_2995), casquillo/eje estriado fotografiado en IMG_3649 y datos de app Giant en IMG_4275 y IMG_4276 (HW X2YB1, modelo software 2YA, SW 20220328000A, 22191 km totales; Smart Gateway 10Y HW 202007000 / SW 20260205000).",
+          "photo": "IMG_4275",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Asistencia al pedaleo",
+          "code": "2417-FLRMRG-01",
+          "date": "",
+          "id": "1796100000218",
+          "loc": "",
+          "name": "Mando",
+          "notes": "Ficha Giant: Giant RideControl Ergo3, grip integrated remote. Código de la foto: 2417-FLRMRG-01 / BFAEC22Y23000048.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Asistencia al pedaleo",
+          "code": "",
+          "date": "",
+          "id": "1796100000217",
+          "loc": "",
+          "name": "Pantalla",
+          "notes": "Ficha Giant: Giant RideControl GO, frame integrated LED console Optional wireless ANT+ display. Complementado en pruebas con Bryton Rider 750 mostrando batería al 6% y 3%, Modo Recar. y Modo de Asist (IMG_3201, IMG_3202, IMG_3204, IMG_3205, video_2). App Giant (IMG_4276): RideControl Go HW 202005000, SW 20241008000.",
+          "photo": "IMG_4276",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Asistencia al pedaleo",
+          "code": "",
+          "date": "",
+          "id": "1796100000216",
+          "loc": "",
+          "name": "Conectividad",
+          "notes": "Ficha Giant: Giant RideControl App enabled ANT+ wireless display signal with e-bike profile. En video_1 (con bici parada a 27,6 km), el indicador en pantalla cae de 12% a 7% (rango de 24,0 a 14,0 km) antes de estabilizarse.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "527-BTCVR-0002",
+          "date": "",
+          "id": "1796100000227",
+          "loc": "",
+          "name": "Cubierta de batería Giant",
+          "notes": "Tapa/cubierta de batería Giant (IMG_3002). Referencia moldeada: 527-BTCVR-0002, material PA66+20%GF+10%CF, molde VLD-I-1015.",
+          "photo": "IMG_3002",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "527-MTCVRD-0002",
+          "date": "",
+          "id": "1796100000225",
+          "loc": "",
+          "name": "Protector inferior del motor (Cubrecárter)",
+          "notes": "Carcasa protectora inferior Giant (IMG_2984, IMG_2991). Referencia moldeada: 527-MTCVRD-0002, material PA6+30%GF (poliamida con 30% fibra de vidrio), molde VLD-1-1014 / MOLD-1-1814.",
+          "photo": "IMG_2991",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "527-MTCVRR-0001",
+          "date": "",
+          "id": "1796100000226",
+          "loc": "",
+          "name": "Tapa lateral derecha del motor",
+          "notes": "Tapa lateral derecha Giant (IMG_2992). Referencia moldeada: 527-MTCVRR-0001, material PA6+30%GF, molde VLD-1-1013.",
+          "photo": "IMG_2992",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "",
+          "date": "",
+          "id": "1796100000229",
+          "loc": "",
+          "name": "Tornillería / anclaje (tornillo Allen, arandela y tuerca cuadrada)",
+          "notes": "Conjunto de tornillo Allen con fijador azul en la rosca, arandela plana y tuerca cuadrada (IMG_3640, IMG_3640_2, AFE2576C-0514-4E5F-B04D-F316F4E63203), con mediciones de calibre de pie de rey en IMG_3642 a IMG_3644.",
+          "photo": "IMG_3640_2",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "",
+          "date": "",
+          "id": "1796100000231",
+          "loc": "",
+          "name": "Pieza metálica escalonada / guía",
+          "notes": "Pieza metálica negra con cuerpo cilíndrico y pestaña/escalón lateral fotografiada en IMG_3645 a IMG_3648.",
+          "photo": "IMG_3645",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "",
+          "date": "",
+          "id": "1796100000215",
+          "loc": "",
+          "name": "Patilla de cambio (UDH)",
+          "notes": "0B5765FD_FD5E_4D0B_9C0E_43FF6249D612\nFicha Giant: patilla de cambio UDH. El tornillo UDH se aprieta a 25 N·m (etiqueta).",
+          "photo": "FOTO_PATILLA_UDH",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Componentes",
+          "code": "",
+          "date": "",
+          "id": "1796100000214",
+          "loc": "",
+          "name": "Puños",
+          "notes": "Ficha Giant: Giant Tactal Pro-E, tapered design, 135mm Ø28~30mm (S/M) 142mm Ø29~32mm (L/XL).",
+          "photo": "FOTO_PUNOS_TACTAL_PROE",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Componentes",
+          "code": "",
+          "date": "",
+          "id": "1796100000213",
+          "loc": "",
+          "name": "Potencia",
+          "notes": "Ficha Giant: Giant Contact SL 35. Marca CONTACT con límite de apriete Max 8Nm registrada en IMG_3692.",
+          "photo": "IMG_3692",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Componentes",
+          "code": "",
+          "date": "",
+          "id": "1796100000212",
+          "loc": "",
+          "name": "Tija de sillín",
+          "notes": "Ficha Giant: Giant Contact Switch, dropper, 30,9mm (S:125/M:150/ L&XL:170). Medición de altura/recorrido registrada en IMG_3049.",
+          "photo": "IMG_3049",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Componentes",
+          "code": "",
+          "date": "",
+          "id": "1796100000211",
+          "loc": "",
+          "name": "Sillín",
+          "notes": "Ficha Giant: Giant Romero, Neutral.",
+          "photo": "FOTO_SILLIN_GIANT_ROMERO",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Componentes",
+          "code": "",
+          "date": "",
+          "id": "1796100000210",
+          "loc": "",
+          "name": "Pedales",
+          "notes": "Ficha Giant: Flatpedal.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "",
+          "date": "",
+          "id": "1796100000209",
+          "loc": "",
+          "name": "Manetas de cambio",
+          "notes": "Ficha Giant: Shimano Deore SLX.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "",
+          "date": "",
+          "id": "1796100000208",
+          "loc": "",
+          "name": "Desviador",
+          "notes": "Ficha Giant: MRP HD2 co-moulded chain guide.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "CS-M6100",
+          "date": "",
+          "id": "1796100000207",
+          "loc": "",
+          "name": "Casete",
+          "notes": "Ficha Giant: Shimano CS-M6100, 10-51T, 12-speed. Etiqueta: CS-M6100 12S Japan.",
+          "photo": "IMG_9649",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "",
+          "date": "",
+          "id": "1796100000206",
+          "loc": "",
+          "name": "Cadena",
+          "notes": "Ficha Giant: KMC e.12 Sport, NP/NP, e-bike optimized. Desmontada en fotos de mantenimiento del basculante (IMG_2855, IMG_2856).",
+          "photo": "IMG_2855",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Ruedas",
+          "code": "",
+          "date": "",
+          "id": "1796100000205",
+          "loc": "",
+          "name": "Llantas",
+          "notes": "Ficha Giant: Giant AM30, Tubeless ready, 30mm inner width, 29\".",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "FH-MT410-B",
+          "date": "",
+          "id": "1796100000204",
+          "loc": "",
+          "name": "Bujes",
+          "notes": "Ficha Giant: Shimano MT410, Boost, Center-Lock, [F] 110x15 [R] 148x12mm Micro-Spline Drive Body Thru-axle. Etiqueta del buje trasero: FH-MT410-B. Rodamientos inspeccionados: 6903-2RS / S-FH y 6903-2RS C2 / S-HB (IMG_3248, IMG_3249); 6803 2RS marcado SK y 6803 2RS con marcas + aro/separador fino negro (IMG_3425 a IMG_3427).",
+          "photo": "IMG_3248",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Ruedas",
+          "code": "",
+          "date": "",
+          "id": "1796100000203",
+          "loc": "",
+          "name": "Radios",
+          "notes": "Ficha Giant: Sapim E-Lite [R] Race [F], e-bike optimized.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Ruedas",
+          "code": "",
+          "date": "",
+          "id": "1796100000202",
+          "loc": "",
+          "name": "Extras",
+          "notes": "Ficha Giant: Tubeless kit (liquid, valves, levers, manual, tool) Inner tube supplied. Inflador/cabezal metálico con detalles rojos en válvula trasera (IMG_3264); cartucho de CO2 con funda negra y cabezal/regulador metálico plateado y rojo con mando open/close (IMG_3265 a IMG_3268).",
+          "photo": "IMG_3265",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Suspensiones y rodamientos",
+          "code": "803-00-142",
+          "date": "",
+          "id": "1796100000235",
+          "loc": "",
+          "name": "Kit de reconstrucción Fox Air Sleeve (803-00-142)",
+          "notes": "Etiqueta 803-00-142, Made in Taiwan, FTW 1304318 A-G, 0611056143667: Kit: Rebuild, FLOAT Line Air Sleeve, Service Instruction, Special Q-Ring (IMG_4263).",
+          "photo": "IMG_4263",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Repuesto"
+        },
+        {
+          "cat": "Accesorios",
+          "code": "",
+          "date": "",
+          "id": "1796100000234",
+          "loc": "",
+          "name": "Pieza naranja con rosca/boquilla negra ('Good luck and good racing.')",
+          "notes": "Pieza con tapa negra roscada y cuerpo naranja de 3 segmentos/ranuras con texto 'Good luck and good racing.' (IMG_4245, IMG_4246).",
+          "photo": "IMG_4245",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Suspensiones y rodamientos",
+          "code": "803-01-727",
+          "date": "",
+          "id": "1796100000233",
+          "loc": "",
+          "name": "Kit de juntas Fox Seal Kit (803-01-727)",
+          "notes": "Etiqueta 803-01-727, Made in Taiwan, FTW 1275817 A-E, 0821973423470: Seal Kit: 2022 FLOAT X/Bomber Air and 2024 FLOAT, Air Sleeve (IMG_0497).",
+          "photo": "IMG_0497",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Repuesto"
+        },
+        {
+          "cat": "Suspensiones y rodamientos",
+          "code": "64111",
+          "date": "",
+          "id": "1796100000232",
+          "loc": "",
+          "name": "Kit de retenes horquilla Fox 36/46 mm (SKU 64111)",
+          "notes": "Bolsa con etiqueta SKU 64111, Fox fork seal kit 36/46 mm, código 8 430495 477230 (IMG_0498).",
+          "photo": "IMG_0498",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Repuesto"
+        },
+        {
+          "cat": "Suspensiones y rodamientos",
+          "code": "FUSHI BEARING",
+          "date": "",
+          "id": "1796100000230",
+          "loc": "",
+          "name": "Rodamientos FUSHI BEARING (sello amarillo)",
+          "notes": "Dos rodamientos sellados de sello amarillo en blíster FUSHI BEARING registrados en IMG_3465.",
+          "photo": "IMG_3465",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 2,
+          "type": "Repuesto"
+        },
+        {
+          "cat": "Herramientas",
+          "code": "CC-Z-617WD-2",
+          "date": "2021-08-25",
+          "id": "1796100000228",
+          "loc": "",
+          "name": "Llave dinamométrica BikeHand y puntas",
+          "notes": "Herramienta de taller (IMG_3077, IMG_3078): BikeHand CC-Z-617WD-2, S/N 21082616264, capacidad 1-25 N·m, norma DIN-ISO-6789, certificado de calibración 2021/8/25. Incluye extensión y maletín de vasos/puntas.",
+          "photo": "IMG_3077",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Herramienta"
+        },
+        {
+          "cat": "Accesorios",
+          "code": "",
+          "date": "",
+          "id": "1796100000201",
+          "loc": "",
+          "name": "Candado/anti-robo",
+          "notes": "Ficha Giant: Torx 25 Battery Lock with built-in Torque limiter.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "",
+          "date": "",
+          "id": "1796100000016",
+          "loc": "",
+          "name": "Amortiguador",
+          "notes": "Ficha Giant: Fox DPS Performance, EVOL Large Volume sleeve, 3-position Lever, 185x52.5mm Trunnion mount, custom tuned, recommended sag: 30%. Etiqueta: E-MTB tuned, 350 PSI máx.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "RD-M8150-12/M8100",
+          "date": "",
+          "id": "1796100000015",
+          "loc": "",
+          "name": "Cambio trasero",
+          "notes": "Ficha Giant: Shimano Deore SLX, 12-speed, Shadow+. Visible desmontado/colgado durante revisión del basculante (IMG_2855, IMG_2856, IMG_2857). Manual de sustitución de roldanas (IMG_3684): 2,5 - 5 N·m y sentido de giro; caja Shimano Pulley Set RD-M8150-12/M8100 Deore XT en IMG_3685.",
+          "photo": "IMG_3685",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "BR-M7120",
+          "date": "",
+          "id": "1796100000014",
+          "loc": "",
+          "name": "Frenos — pinza BR-M7120",
+          "notes": "Ficha Giant: Shimano SLX, BR-M7120, 4-piston, hydraulic disc, 203mm. Pinza trasera. Despiece oficial BR-M7120 / SM-BH90-SBM / SM-RT70 en IMG_7940.",
+          "photo": "IMG_7940",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "",
+          "date": "",
+          "id": "1796100000013",
+          "loc": "",
+          "name": "Palancas de frenos",
+          "notes": "Ficha Giant: Shimano SLX, I-spec EV. Funciona con aceite mineral Shimano. En la foto también se ve el timbre.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "",
+          "date": "",
+          "id": "1796100000012",
+          "loc": "",
+          "name": "Frenos — manguera High Power",
+          "notes": "Manguera hidráulica Shimano High Power Brake Hose (SM-BH90-SBM en despiece IMG_7940).",
+          "photo": "IMG_7940",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "SM-RT64-L",
+          "date": "",
+          "id": "1796100000011",
+          "loc": "",
+          "name": "Frenos — disco 203 mm",
+          "notes": "Shimano SM-RT64-L, 203 mm, Center Lock, anillo a 40 Nm, espesor mínimo 1,5 mm. Ajustar cantidad si son dos.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "G31F03507",
+          "date": "2024-01-25",
+          "id": "1796100000010",
+          "loc": "",
+          "name": "Cuadro",
+          "notes": "Ficha Giant: Advanced-grade composite frame, Advanced-grade rear triangle, Advanced forged composite upper rocker, 140mm Maestro suspension system, patilla de cambio UDH. Tallas S, M, L, XL; colores Gloss Carbon Smoke/Matte Carbon Smoke. Mi bici: Trance X Advanced E+ 2 WOB 25km/h M Carbon Smoke, talla M, 25 km/h, 23,0 kg, producida en 2023, circunferencia rueda 2314 mm (IMG_4277). Comprada en Ciclos Martos (Cartagena), ref. 2303308105. Fotos de montaje/revisión de basculante y pivote superior con marca '2' (IMG_2855, IMG_2856, IMG_2857, IMG_2859). Etiqueta 1075661-0406-T (IMG_3686, IMG_3691) y rodamientos 6900VRSU TPX (IMG_4039, IMG_4044) y 63800VRSU TPX (IMG_4043, IMG_4043_2).",
+          "photo": "IMG_4043_2",
+          "extraPhotos": [],
+          "price": 5200,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Cuadro",
+          "code": "1080292-0465-T",
+          "date": "",
+          "id": "1796100000009",
+          "loc": "",
+          "name": "Horquilla",
+          "notes": "Ficha Giant: Fox 36 Float Performance E-Tuned, 29er, 150mm travel, 44mm offset, Grip 3-position Micro Adjust damper, Kabolt-X 110. Presión máxima 120 psi (8,3 bar) según etiqueta. Tabla oficial Fox 36mm (IMG_2853): Air-Side Bath FOX 20wt. Gold 10cc, Air Chamber FOX 20wt. Gold 3cc, Damper-Side Bath FOX 20wt. Gold 15cc (FIT4) o FOX 5wt. Teflon Infused 40cc (Grip/Grip2). Mantenimiento y piezas desmontadas en IMG_4230 a IMG_4235 (botellas en banco de trabajo, dial azul 36 FLOAT, tapa roja, casquillo/vaso negro, tornillo Allen, alojamientos inferiores, espumas y retenes); referencia de SAG y presiones Fox 36 en IMG_4238.",
+          "photo": "IMG_4231",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Componentes",
+          "code": "",
+          "date": "",
+          "id": "1796100000008",
+          "loc": "",
+          "name": "Tija de sillín — abrazadera",
+          "notes": "Se ve una pequeña marca junto al borde del cuadro, bajo el collarín.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Ruedas",
+          "code": "",
+          "date": "",
+          "id": "1796100000007",
+          "loc": "",
+          "name": "Cubiertas — trasera",
+          "notes": "Ficha Giant: Maxxis Dissector 29x2.6\" Foldable, Tubeless, EXO+, 3C MaxxTerra [R]. Etiqueta: 40 PSI.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Ruedas",
+          "code": "",
+          "date": "",
+          "id": "1796100000006",
+          "loc": "",
+          "name": "Cubiertas — delantera",
+          "notes": "Ficha Giant: Maxxis Minion DHF 29x2.6\" Foldable, Tubeless, EXO+, 3C MaxxTerra [F]. Etiqueta: 40 PSI.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Componentes",
+          "code": "",
+          "date": "",
+          "id": "1796100000005",
+          "loc": "",
+          "name": "Manillar",
+          "notes": "Ficha Giant: Giant Contact 35 Trail, 35x780mm. Etiqueta: pinza 35, rise 20, backsweep 9, upsweep 5, largo 780 (confirmado en foto IMG_2858: CLAMP 35 / RISE 20 / BACKSWEEP 9 / UPSWEEP 5 / LENGTH 780).",
+          "photo": "IMG_2858",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "",
+          "date": "",
+          "id": "1796100000004",
+          "loc": "",
+          "name": "Jgo. platos y bielas — bielas",
+          "notes": "Ficha Giant: Praxis e-Cadet+ custom forged crankarm set (S:160mm, M/L: 165mm, XL:170mm). Tornillo M8, 50 Nm; anillo/tuerca TIGHTEN 45 Nm (IMG_3240) e inspección de marcas/melladuras y aros sueltos (IMG_3241, IMG_3242, IMG_3244 a IMG_3247).",
+          "photo": "IMG_3240",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "YAM-104BCD-CL55",
+          "date": "",
+          "id": "1796100000003",
+          "loc": "",
+          "name": "Jgo. platos y bielas — plato",
+          "notes": "Ficha Giant: Praxis Wavetm 36T Cold Forged 4130 premium steel. Desmontado junto al cubrecarter en IMG_2984; marcado en pieza (IMG_2998, IMG_2999): 36T 10-12SP, YAM-104BCD-CL55 y código 230210007.",
+          "photo": "IMG_2998",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Asistencia al pedaleo",
+          "code": "244MP800GL-02",
+          "date": "",
+          "id": "1796100000002",
+          "loc": "",
+          "name": "Batería",
+          "notes": "Ficha Giant: Giant EnergyPak 800Wh, 22700 Lithium cell technology, Aluminium casing with highest safety standard (EN50604), CO2 Neutral production Giant EnergyPak Plus 250 range extender compatible. Etiqueta: aprox. 811 Wh, ID BPDNA22Z13100662. Cubierta asociada 527-BTCVR-0002 (IMG_3002); lecturas de descarga baja registradas en IMG_3201, IMG_3202, IMG_3204, IMG_3205 y video_1. App Giant (IMG_4275, IMG_4276): EnergyPak Smart 800 Integrated, HW 2024051600772, SW 06001B00, capacidad 100%, estado 95%, 83 ciclos de carga.",
+          "photo": "IMG_4275",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Asistencia al pedaleo",
+          "code": "981-4219-01-527",
+          "date": "",
+          "id": "1796100000001",
+          "loc": "",
+          "name": "Cargador",
+          "notes": "Ficha Giant: Giant EnergyPak 6A smart charger, 60% in 2:15h. Modelo GLI270AA, salida 41,8 V 6 A. S/N 2306108497.",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "D03S",
+          "date": "",
+          "id": "1795822887839",
+          "loc": "",
+          "name": "Frenos — pastillas",
+          "notes": "Shimano resina cuatro pistones",
+          "photo": "",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Transmisión",
+          "code": "CN-M7100",
+          "date": "",
+          "id": "1796100000236",
+          "loc": "",
+          "name": "Cadena de repuesto Shimano CN-M7100",
+          "notes": "Caja sin abrir: 12 velocidades, 126 eslabones, con quick-link, Sil-Tec, apta e-bike.",
+          "photo": "EB14E0C0-6990-4224-85FA-80BC8EF9E491_1",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Repuesto"
+        },
+        {
+          "cat": "Asistencia al pedaleo",
+          "code": "981-4519-00-527",
+          "date": "",
+          "id": "1796100000237",
+          "loc": "",
+          "name": "Cargador Giant GLI270CA",
+          "notes": "Segundo cargador. Entrada 100-240 V 4 A, salida 41,8 V 6 A. S/N 2344088783. Caja con SKU 544M36V6A-01V.",
+          "photo": "IMG_0764_1",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        },
+        {
+          "cat": "Herramientas",
+          "code": "",
+          "date": "",
+          "id": "1796100000238",
+          "loc": "",
+          "name": "Alineador de patilla de cambio",
+          "notes": "Varilla con conos para comprobar la alineación de la patilla del cambio; en las fotos está montada en la bici. Identificado por el aspecto: corrígelo si es otra cosa.",
+          "photo": "IMG_9718_1",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Herramienta"
+        },
+        {
+          "cat": "Ruedas",
+          "code": "6903-2RS",
+          "date": "",
+          "id": "1796100000224",
+          "loc": "",
+          "name": "Rodamiento del buje 6903-2RS",
+          "notes": "Rodamiento visible dentro del buje, con la marca 6903-2RS (algo borrosa).",
+          "photo": "IMG_9650_1",
+          "extraPhotos": [],
+          "price": null,
+          "qty": 1,
+          "type": "Instalada"
+        }
+      ]
+    };
+
+    const STORAGE_KEY = "taller_ebike_giant_trance_x_2_clean_v5";
+    const PHOTO_MAP_KEY = "taller_ebike_photos_clean_v5";
+    let state = loadState();
+    let photoMap = loadPhotoMap();
+    let editingId = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("taller_ebike_giant_trance_x_2_clean_v4");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.items)) {
+            parsed.items.forEach(it => {
+              if (!Array.isArray(it.extraPhotos)) it.extraPhotos = [];
+            });
+            return parsed;
+          }
+        }
+      } catch (e) {}
+      return structuredClone(INITIAL_DATA);
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        document.getElementById("saveStatus").textContent = "Guardado automático (" + new Date().toLocaleTimeString() + ")";
+      } catch (e) {
+        document.getElementById("saveStatus").textContent = "Memoria local no disponible; usa Exportar o Copiar JSON";
+      }
+    }
+
+    function loadPhotoMap() {
+      try {
+        return JSON.parse(localStorage.getItem(PHOTO_MAP_KEY) || localStorage.getItem("taller_ebike_photos_clean_v4") || "{}");
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function savePhotoMap() {
+      try {
+        localStorage.setItem(PHOTO_MAP_KEY, JSON.stringify(photoMap));
+      } catch (e) {
+        alert("El almacenamiento local del navegador está lleno.");
+      }
+    }
+
+    function normalizePhotoToken(raw) {
+      return String(raw || "").trim().replace(/\.(jpg|jpeg|png|webp|heic)$/i, "");
+    }
+
+    function parsePhotoList(rawStr) {
+      if (!rawStr) return [];
+      return String(rawStr)
+        .split(/[\s,;]+/)
+        .map(normalizePhotoToken)
+        .filter(Boolean);
+    }
+
+    function extractPhotos(item) {
+      const list = [];
+      const mainPhoto = normalizePhotoToken(item.photo);
+      if (mainPhoto) list.push(mainPhoto);
+
+      if (Array.isArray(item.extraPhotos)) {
+        item.extraPhotos.forEach(p => {
+          const clean = normalizePhotoToken(p);
+          if (clean) list.push(clean);
+        });
+      } else if (typeof item.extraPhotos === "string") {
+        parsePhotoList(item.extraPhotos).forEach(p => list.push(p));
+      }
+
+      const matches = (item.notes || "").match(/\b(IMG_[A-Za-z0-9_]+|FOTO_[A-Za-z0-9_]+|AFE2576C-[A-Za-z0-9-]+|EB14E0C0-[A-Za-z0-9_]+|0B5765FD_[A-Za-z0-9_]+|video_[0-9]+)\b/g);
+      if (matches) {
+        matches.forEach(m => {
+          const clean = normalizePhotoToken(m);
+          if (clean && !list.includes(clean)) list.push(clean);
+        });
+      }
+      return list;
+    }
+
+    function getPhotoCandidates(ref) {
+      const clean = normalizePhotoToken(ref);
+      if (!clean) return [];
+      if (photoMap[clean]) return [photoMap[clean]];
+      return [
+        `fotos/${clean}.jpg`,
+        `fotos/${clean}.JPG`,
+        `fotos/${clean}.jpeg`,
+        `fotos/${clean}.png`
+      ];
+    }
+
+    function esc(str) {
+      return String(str ?? "").replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+
+    function renderFilters() {
+      const catSel = document.getElementById("catFilter");
+      const currentCat = catSel.value;
+      const cats = [...new Set(state.items.map(i => i.cat).filter(Boolean))].sort();
+      catSel.innerHTML = '<option value="">Todas las categorías</option>' +
+        cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+      catSel.value = currentCat;
+    }
+
+    function renderStats() {
+      const total = state.items.length;
+      const withPhotos = state.items.filter(i => extractPhotos(i).length > 0).length;
+      const repuestos = state.items.filter(i => i.type === "Repuesto").length;
+      const herramientas = state.items.filter(i => i.type === "Herramienta").length;
+      document.getElementById("stats").innerHTML = `
+        <span class="pill">${total} elementos</span>
+        <span class="pill">📷 ${withPhotos}/${total} con foto</span>
+        <span class="pill">${repuestos} repuestos</span>
+        <span class="pill">${herramientas} herramientas</span>
+      `;
+    }
+
+    function tryNextImgSrc(imgEl) {
+      const list = JSON.parse(imgEl.dataset.srcs || "[]");
+      let idx = Number(imgEl.dataset.idx || 0) + 1;
+      if (idx < list.length) {
+        imgEl.dataset.idx = String(idx);
+        imgEl.src = list[idx];
+      } else {
+        const wrap = imgEl.parentElement;
+        if (wrap) {
+          const ref = imgEl.dataset.ref || "";
+          wrap.innerHTML = `<div class="card-thumb-empty">📷 Sin imagen cargada (${esc(ref)})<br><span style="font-size:0.72rem;">Toca aquí para adjuntar o ver</span></div>`;
+        }
+      }
+    }
+
+    function renderItems() {
+      renderFilters();
+      renderStats();
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const cat = document.getElementById("catFilter").value;
+      const type = document.getElementById("typeFilter").value;
+      const sortBy = document.getElementById("sortFilter").value;
+
+      const filtered = state.items.filter(item => {
+        if (cat && item.cat !== cat) return false;
+        if (type && item.type !== type) return false;
+        if (!q) return true;
+        const photosStr = extractPhotos(item).join(" ");
+        const blob = `${item.name} ${item.code} ${item.cat} ${item.type} ${item.notes} ${photosStr} ${item.loc}`.toLowerCase();
+        return blob.includes(q);
+      });
+
+      const collator = new Intl.Collator("es", { sensitivity: "base", numeric: true });
+      if (sortBy === "name-asc") {
+        filtered.sort((a, b) => collator.compare(a.name || "", b.name || ""));
+      } else if (sortBy === "name-desc") {
+        filtered.sort((a, b) => collator.compare(b.name || "", a.name || ""));
+      } else if (sortBy === "cat-asc") {
+        filtered.sort((a, b) => collator.compare(a.cat || "", b.cat || "") || collator.compare(a.name || "", b.name || ""));
+      } else if (sortBy === "no-photo-first") {
+        filtered.sort((a, b) => {
+          const pa = extractPhotos(a).length > 0 ? 1 : 0;
+          const pb = extractPhotos(b).length > 0 ? 1 : 0;
+          return pa - pb || collator.compare(a.name || "", b.name || "");
+        });
+      } else if (sortBy === "photo-first") {
+        filtered.sort((a, b) => {
+          const pa = extractPhotos(a).length > 0 ? 0 : 1;
+          const pb = extractPhotos(b).length > 0 ? 0 : 1;
+          return pa - pb || collator.compare(a.name || "", b.name || "");
+        });
+      }
+
+      const grid = document.getElementById("itemsGrid");
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="toolbar">No hay elementos que coincidan con el filtro.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const photos = extractPhotos(item);
+        const firstPhoto = photos[0] || "";
+        const srcs = firstPhoto ? getPhotoCandidates(firstPhoto) : [];
+        return `
+          <article class="item">
+            <div>
+              ${firstPhoto ? `
+                <div class="card-thumb-wrap" data-open-item="${esc(item.id)}" data-photo-idx="0">
+                  <img src="${esc(srcs[0])}" data-srcs='${esc(JSON.stringify(srcs))}' data-idx="0" data-ref="${esc(firstPhoto)}" alt="${esc(item.name)}" onerror="tryNextImgSrc(this)" />
+                  ${photos.length > 1 ? `<span class="photo-count-badge">+${photos.length - 1} más (${photos.length} fotos)</span>` : ""}
+                </div>
+              ` : ""}
+              <div class="item-head" style="${firstPhoto ? "margin-top:10px;" : ""}">
+                <h3 class="item-title">${esc(item.name)}</h3>
+                <span class="pill" style="font-size:0.75rem;">×${esc(item.qty ?? 1)}</span>
+              </div>
+              <div class="badges">
+                <span class="badge type-${esc(item.type)}">${esc(item.type)}</span>
+                <span class="badge">${esc(item.cat)}</span>
+                ${item.code ? `<span class="badge">Ref: ${esc(item.code)}</span>` : ""}
+                ${item.price != null ? `<span class="badge">${esc(item.price)} €</span>` : ""}
+                ${item.date ? `<span class="badge">${esc(item.date)}</span>` : ""}
+                ${item.loc ? `<span class="badge">📍 ${esc(item.loc)}</span>` : ""}
+              </div>
+              <p class="notes" style="margin-top:10px;">${esc(item.notes)}</p>
+              ${photos.length ? `
+                <div class="photos" style="margin-top:10px;">
+                  ${photos.map((p, pIdx) => `<span class="photo-tag ${photoMap[p] ? "has-img" : ""}" data-open-item="${esc(item.id)}" data-photo-idx="${pIdx}">📷 ${esc(p)}${photoMap[p] ? " ✓" : ""}</span>`).join("")}
+                </div>
+              ` : ""}
+            </div>
+            <div class="item-actions">
+              <button type="button" class="secondary small" data-open-item="${esc(item.id)}" data-photo-idx="0">📷 Fotos (${photos.length})</button>
+              <button type="button" class="secondary small" data-edit="${esc(item.id)}">Editar</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-edit]").forEach(btn => {
+        btn.addEventListener("click", () => openEdit(btn.dataset.edit));
+      });
+      grid.querySelectorAll("[data-open-item]").forEach(el => {
+        el.addEventListener("click", () => {
+          const itemId = el.dataset.openItem;
+          const idx = Number(el.dataset.photoIdx || 0);
+          openItemGallery(itemId, idx);
+        });
+      });
+    }
+
+    const editDialog = document.getElementById("editDialog");
+    function openEdit(id = null) {
+      editingId = id;
+      const item = id ? state.items.find(i => i.id === id) : {
+        id: String(Date.now()),
+        name: "", cat: "Componentes", type: "Instalada", code: "",
+        qty: 1, price: null, date: "", loc: "", photo: "", extraPhotos: [], notes: ""
+      };
+      document.getElementById("dialogTitle").textContent = id ? "Editar elemento" : "Nuevo elemento";
+      document.getElementById("fName").value = item.name || "";
+      document.getElementById("fCat").value = item.cat || "";
+      document.getElementById("fType").value = item.type || "Instalada";
+      document.getElementById("fCode").value = item.code || "";
+      document.getElementById("fQty").value = item.qty ?? 1;
+      document.getElementById("fPrice").value = item.price ?? "";
+      document.getElementById("fDate").value = item.date || "";
+      document.getElementById("fLoc").value = item.loc || "";
+      document.getElementById("fPhoto").value = item.photo || "";
+      document.getElementById("fExtraPhotos").value = Array.isArray(item.extraPhotos) ? item.extraPhotos.join(", ") : (item.extraPhotos || "");
+      document.getElementById("fNotes").value = item.notes || "";
+      editDialog.showModal();
+    }
+
+    document.getElementById("itemForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const rawPrice = document.getElementById("fPrice").value.trim();
+      const extraList = parsePhotoList(document.getElementById("fExtraPhotos").value);
+      const updated = {
+        id: editingId || String(Date.now()),
+        name: document.getElementById("fName").value.trim(),
+        cat: document.getElementById("fCat").value.trim(),
+        type: document.getElementById("fType").value,
+        code: document.getElementById("fCode").value.trim(),
+        qty: Number(document.getElementById("fQty").value) || 0,
+        price: rawPrice === "" ? null : Number(rawPrice),
+        date: document.getElementById("fDate").value,
+        loc: document.getElementById("fLoc").value.trim(),
+        photo: normalizePhotoToken(document.getElementById("fPhoto").value),
+        extraPhotos: extraList,
+        notes: document.getElementById("fNotes").value.trim()
+      };
+      const idx = state.items.findIndex(i => i.id === updated.id);
+      if (idx >= 0) state.items[idx] = updated;
+      else state.items.push(updated);
+      saveState();
+      renderItems();
+      editDialog.close();
+    });
+    document.getElementById("cancelBtn").addEventListener("click", () => editDialog.close());
+    document.getElementById("addBtn").addEventListener("click", () => openEdit(null));
+
+    const photoDialog = document.getElementById("photoDialog");
+    let activeItemId = null;
+    let activePhotoRef = "";
+    let activeGalleryPhotos = [];
+    let activeGalleryIndex = 0;
+
+    function stepGalleryPhoto(delta) {
+      if (activeGalleryPhotos.length <= 1) return;
+      const len = activeGalleryPhotos.length;
+      activeGalleryIndex = (activeGalleryIndex + delta + len) % len;
+      renderGalleryView();
+    }
+
+    function renderGalleryView() {
+      const strip = document.getElementById("photoGalleryStrip");
+      const img = document.getElementById("photoImg");
+      const missingMsg = document.getElementById("photoMissingMsg");
+      const prevBtn = document.getElementById("prevPhotoBtn");
+      const nextBtn = document.getElementById("nextPhotoBtn");
+
+      if (!activeGalleryPhotos.length) {
+        activePhotoRef = "";
+        document.getElementById("photoRefText").textContent = "Esta ficha aún no tiene nombres de foto. Pulsa Editar para añadirlos en «Foto principal» o «Fotos adicionales».";
+        strip.innerHTML = "";
+        img.style.display = "none";
+        missingMsg.style.display = "none";
+        if (prevBtn) prevBtn.disabled = true;
+        if (nextBtn) nextBtn.disabled = true;
+        return;
+      }
+
+      if (activeGalleryIndex < 0 || activeGalleryIndex >= activeGalleryPhotos.length) {
+        activeGalleryIndex = 0;
+      }
+      activePhotoRef = activeGalleryPhotos[activeGalleryIndex];
+      const hasMultiple = activeGalleryPhotos.length > 1;
+      if (prevBtn) prevBtn.disabled = !hasMultiple;
+      if (nextBtn) nextBtn.disabled = !hasMultiple;
+      document.getElementById("photoRefText").textContent = `Foto ${activeGalleryIndex + 1} de ${activeGalleryPhotos.length}: ${activePhotoRef}`;
+
+      strip.innerHTML = activeGalleryPhotos.map((ref, idx) => `
+        <button type="button" class="gallery-chip ${idx === activeGalleryIndex ? "active" : ""}" data-gidx="${idx}">
+          ${idx + 1}. ${esc(ref)}
+        </button>
+      `).join("");
+
+      strip.querySelectorAll("[data-gidx]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeGalleryIndex = Number(btn.dataset.gidx);
+          renderGalleryView();
+        });
+      });
+
+      const candidates = getPhotoCandidates(activePhotoRef);
+      let cIdx = 0;
+      missingMsg.style.display = "none";
+
+      function loadCandidate() {
+        if (cIdx >= candidates.length) {
+          img.removeAttribute("src");
+          img.style.display = "none";
+          missingMsg.style.display = "block";
+          return;
+        }
+        img.onerror = () => {
+          cIdx++;
+          loadCandidate();
+        };
+        img.onload = () => {
+          img.style.display = "block";
+          missingMsg.style.display = "none";
+        };
+        img.src = candidates[cIdx];
+      }
+      loadCandidate();
+    }
+
+    function openItemGallery(itemId, startIndex = 0) {
+      const item = state.items.find(i => i.id === itemId);
+      if (!item) return;
+      activeItemId = item.id;
+      document.getElementById("photoTitle").textContent = item.name || "Fotos del elemento";
+      activeGalleryPhotos = extractPhotos(item);
+      activeGalleryIndex = startIndex;
+      renderGalleryView();
+      photoDialog.showModal();
+    }
+
+    function renameItemPhotoRef(item, oldRef, newRef) {
+      if (!item || !newRef || oldRef === newRef) return;
+      const cleanOld = normalizePhotoToken(oldRef);
+      const cleanNew = normalizePhotoToken(newRef);
+      if (!cleanNew || cleanOld === cleanNew) return;
+
+      if (normalizePhotoToken(item.photo) === cleanOld) {
+        item.photo = cleanNew;
+      }
+
+      if (Array.isArray(item.extraPhotos) && item.extraPhotos.length) {
+        item.extraPhotos = item.extraPhotos.map(p =>
+          normalizePhotoToken(p) === cleanOld ? cleanNew : normalizePhotoToken(p)
+        );
+      }
+
+      if (cleanOld && item.notes) {
+        const escapedOld = cleanOld.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const noteRegex = new RegExp(`\\b${escapedOld}(?:\\.(?:jpg|jpeg|png|webp|heic))?\\b`, "gi");
+        if (noteRegex.test(item.notes)) {
+          item.notes = item.notes.replace(noteRegex, cleanNew);
+        }
+      }
+
+      activeGalleryPhotos = extractPhotos(item);
+      const nextIdx = activeGalleryPhotos.indexOf(cleanNew);
+      if (nextIdx >= 0) {
+        activeGalleryIndex = nextIdx;
+      }
+      activePhotoRef = cleanNew;
+      saveState();
+    }
+
+    document.getElementById("photoFileInput").addEventListener("change", e => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const item = activeItemId ? state.items.find(i => i.id === activeItemId) : null;
+      const rawFileBase = cleanCameraPhotoName(file.name, "");
+      const currentRef = normalizePhotoToken(activePhotoRef);
+      const targetKey = (!currentRef || /^FOTO_\d+$/i.test(currentRef))
+        ? rawFileBase
+        : (rawFileBase && rawFileBase.toLowerCase() !== currentRef.toLowerCase() ? rawFileBase : currentRef);
+
+      const reader = new FileReader();
+      reader.onload = () => {
+        const tempImg = new Image();
+        tempImg.onload = () => {
+          const maxSide = 1280;
+          let { width, height } = tempImg;
+          if (width > maxSide || height > maxSide) {
+            if (width > height) {
+              height = Math.round((height * maxSide) / width);
+              width = maxSide;
+            } else {
+              width = Math.round((width * maxSide) / height);
+              height = maxSide;
+            }
+          }
+          const canvas = document.createElement("canvas");
+          canvas.width = width;
+          canvas.height = height;
+          canvas.getContext("2d").drawImage(tempImg, 0, 0, width, height);
+          const compressed = canvas.toDataURL("image/jpeg", 0.78);
+          photoMap[targetKey] = compressed;
+          savePhotoMap();
+
+          if (item) {
+            if (!currentRef) {
+              if (!item.photo) {
+                item.photo = targetKey;
+              } else {
+                if (!Array.isArray(item.extraPhotos)) item.extraPhotos = [];
+                item.extraPhotos.push(targetKey);
+              }
+              saveState();
+              activeGalleryPhotos = extractPhotos(item);
+              activeGalleryIndex = Math.max(0, activeGalleryPhotos.indexOf(targetKey));
+              activePhotoRef = targetKey;
+            } else if (currentRef !== targetKey) {
+              renameItemPhotoRef(item, currentRef, targetKey);
+            }
+          } else {
+            activePhotoRef = targetKey;
+          }
+
+          renderGalleryView();
+          renderItems();
+          e.target.value = "";
+        };
+        tempImg.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+    document.getElementById("prevPhotoBtn").addEventListener("click", () => stepGalleryPhoto(-1));
+    document.getElementById("nextPhotoBtn").addEventListener("click", () => stepGalleryPhoto(1));
+    document.getElementById("closePhotoBtn").addEventListener("click", () => photoDialog.close());
+    photoDialog.addEventListener("keydown", e => {
+      if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        stepGalleryPhoto(-1);
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        stepGalleryPhoto(1);
+      }
+    });
+
+    document.getElementById("searchInput").addEventListener("input", renderItems);
+    document.getElementById("catFilter").addEventListener("change", renderItems);
+    document.getElementById("typeFilter").addEventListener("change", renderItems);
+    document.getElementById("sortFilter").addEventListener("change", renderItems);
+
+    document.getElementById("exportBtn").addEventListener("click", async () => {
+      const jsonText = JSON.stringify(state, null, 2);
+      const fileName = "Taller_eBike_Giant_Trance_X_2.json";
+      try {
+        const file = new File([jsonText], fileName, { type: "application/json" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({ files: [file], title: fileName });
+          return;
+        }
+      } catch (e) {}
+
+      try {
+        const blob = new Blob([jsonText], { type: "application/json;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = fileName;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+      } catch (e) {
+        openIoDialog();
+      }
+    });
+
+    const ioStatusBanner = document.getElementById("ioStatusBanner");
+    function showBanner(msg, isError = false) {
+      ioStatusBanner.style.display = "block";
+      ioStatusBanner.style.borderColor = isError ? "#dc2626" : "var(--accent)";
+      ioStatusBanner.style.color = isError ? "#b91c1c" : "var(--text)";
+      ioStatusBanner.textContent = msg;
+    }
+
+    async function readFileTextSafely(file) {
+      if (typeof file.text === "function") {
+        try {
+          return await file.text();
+        } catch (e) {}
+      }
+      return await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result ?? ""));
+        reader.onerror = () => reject(reader.error || new Error("No se pudo leer el archivo."));
+        reader.readAsText(file);
+      });
+    }
+
+    async function handleImportFileInput(e) {
+      const inputEl = e.target;
+      const file = inputEl.files && inputEl.files[0];
+      if (!file) {
+        showBanner("No se seleccionó ningún archivo JSON.", true);
+        return;
+      }
+      showBanner("Leyendo archivo «" + file.name + "»...");
+      try {
+        const rawText = await readFileTextSafely(file);
+        const cleaned = rawText.replace(/^\uFEFF/, "").trim();
+        const parsed = JSON.parse(cleaned);
+        const list = Array.isArray(parsed) ? parsed : parsed.items;
+        if (!Array.isArray(list)) {
+          throw new Error("El JSON no contiene una lista 'items' válida.");
+        }
+        list.forEach(it => {
+          if (!Array.isArray(it.extraPhotos)) it.extraPhotos = [];
+        });
+        state = Array.isArray(parsed) ? { nombre: "Giant Trance X + 2", items: list } : parsed;
+        saveState();
+        renderItems();
+        showBanner("✓ Importado correctamente: " + state.items.length + " elementos desde «" + file.name + "».");
+      } catch (err) {
+        showBanner("✕ Error al importar «" + file.name + "»: " + (err && err.message ? err.message : err), true);
+      } finally {
+        inputEl.value = "";
+      }
+    }
+
+    const importInputEl = document.getElementById("importFileInput");
+    importInputEl.addEventListener("change", handleImportFileInput);
+    importInputEl.addEventListener("input", handleImportFileInput);
+
+    const ioPanel = document.getElementById("ioPanel");
+    const ioFeedback = document.getElementById("ioFeedback");
+    function openIoDialog() {
+      const ta = document.getElementById("ioTextarea");
+      ta.value = JSON.stringify(state, null, 2);
+      ioPanel.style.display = "block";
+      ioFeedback.textContent = "";
+      ioPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+    document.getElementById("ioTextBtn").addEventListener("click", openIoDialog);
+    document.getElementById("closeIoBtn").addEventListener("click", () => {
+      ioPanel.style.display = "none";
+    });
+    document.getElementById("selectAllIoBtn").addEventListener("click", () => {
+      const ta = document.getElementById("ioTextarea");
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      ioFeedback.textContent = "Texto seleccionado";
+    });
+    document.getElementById("copyIoBtn").addEventListener("click", async () => {
+      const ta = document.getElementById("ioTextarea");
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(ta.value);
+          ioFeedback.textContent = "Copiado al portapapeles";
+          return;
+        }
+      } catch (e) {}
+      try {
+        document.execCommand("copy");
+        ioFeedback.textContent = "Copiado al portapapeles";
+      } catch (e) {
+        ioFeedback.textContent = "Mantén pulsado sobre el texto y toca Copiar";
+      }
+    });
+    document.getElementById("applyIoBtn").addEventListener("click", () => {
+      try {
+        const rawVal = document.getElementById("ioTextarea").value.trim();
+        const parsed = JSON.parse(rawVal);
+        const list = Array.isArray(parsed) ? parsed : parsed.items;
+        if (!Array.isArray(list)) throw new Error("Formato JSON no válido.");
+        list.forEach(it => {
+          if (!Array.isArray(it.extraPhotos)) it.extraPhotos = [];
+        });
+        state = Array.isArray(parsed) ? { nombre: "Giant Trance X + 2", items: list } : parsed;
+        saveState();
+        renderItems();
+        ioPanel.style.display = "none";
+        alert("JSON cargado correctamente (" + state.items.length + " elementos).");
+      } catch (err) {
+        ioFeedback.textContent = "Error: " + err.message;
+        alert("Error en el JSON: " + err.message);
+      }
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (confirm("¿Restaurar los 55 elementos originales depurados de la Giant Trance X + 2?")) {
+        state = structuredClone(INITIAL_DATA);
+        saveState();
+        renderItems();
+      }
+    });
+
+      const MAX_CAMERA_SIDE = 1280;
+    const CAMERA_JPEG_QUALITY = 0.78;
+    let lastEditCapture = null;
+    let lastViewerCapture = null;
+
+    function cleanCameraPhotoName(rawName, fallbackBase = "") {
+      const base = String(rawName || fallbackBase || "")
+        .trim()
+        .replace(/\.(jpg|jpeg|png|webp|heic)$/i, "")
+        .replace(/[^a-zA-Z0-9_-]/g, "_");
+      return base || ("FOTO_" + Date.now());
+    }
+
+    function compressCameraFileToDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const tempImg = new Image();
+          tempImg.onload = () => {
+            let { width, height } = tempImg;
+            if (width > MAX_CAMERA_SIDE || height > MAX_CAMERA_SIDE) {
+              if (width > height) {
+                height = Math.round((height * MAX_CAMERA_SIDE) / width);
+                width = MAX_CAMERA_SIDE;
+              } else {
+                width = Math.round((width * MAX_CAMERA_SIDE) / height);
+                height = MAX_CAMERA_SIDE;
+              }
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = width;
+            canvas.height = height;
+            canvas.getContext("2d").drawImage(tempImg, 0, 0, width, height);
+            resolve(canvas.toDataURL("image/jpeg", CAMERA_JPEG_QUALITY));
+          };
+          tempImg.onerror = reject;
+          tempImg.src = reader.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function triggerCameraJpegDownload(captureObj) {
+      if (!captureObj) return;
+      const link = document.createElement("a");
+      link.href = captureObj.dataUrl;
+      link.download = captureObj.key + ".jpg";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    }
+
+    // Cámara en Editar elemento
+    const editCameraInput = document.getElementById("editCameraInput");
+    const editCameraBtn = document.getElementById("editCameraBtn");
+    const editCameraName = document.getElementById("editCameraName");
+    const editDownloadCameraBtn = document.getElementById("editDownloadCameraBtn");
+    const editCameraStatus = document.getElementById("editCameraStatus");
+
+    editCameraBtn.addEventListener("click", () => {
+      const fPhotoVal = normalizePhotoToken(document.getElementById("fPhoto").value);
+      if (!editCameraName.value.trim() && fPhotoVal) {
+        editCameraName.value = fPhotoVal;
+      }
+      editCameraInput.click();
+    });
+
+    editCameraInput.addEventListener("change", async e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const fPhotoEl = document.getElementById("fPhoto");
+      const key = cleanCameraPhotoName(editCameraName.value, fPhotoEl.value);
+      editCameraName.value = key;
+      if (!normalizePhotoToken(fPhotoEl.value)) {
+        fPhotoEl.value = key;
+      }
+      try {
+        const compressed = await compressCameraFileToDataUrl(file);
+        photoMap[key] = compressed;
+        savePhotoMap();
+        lastEditCapture = { key, dataUrl: compressed };
+        editDownloadCameraBtn.style.display = "inline-block";
+        editCameraStatus.textContent = 'Guardada "' + key + '.jpg" en local. Descárgala para subirla a fotos/.';
+        renderItems();
+      } catch (err) {
+        editCameraStatus.textContent = "No se pudo procesar la foto de la cámara.";
+      } finally {
+        e.target.value = "";
+      }
+    });
+
+    editDownloadCameraBtn.addEventListener("click", () => {
+      triggerCameraJpegDownload(lastEditCapture);
+    });
+
+    // Cámara en Visor de foto
+    const viewerCameraInput = document.getElementById("viewerCameraInput");
+    const viewerCameraBtn = document.getElementById("viewerCameraBtn");
+    const viewerCameraName = document.getElementById("viewerCameraName");
+    const viewerDownloadCameraBtn = document.getElementById("viewerDownloadCameraBtn");
+    const viewerCameraStatus = document.getElementById("viewerCameraStatus");
+
+    viewerCameraBtn.addEventListener("click", () => {
+      const currentRef = normalizePhotoToken(activePhotoRef);
+      if (!viewerCameraName.value.trim() && currentRef) {
+        viewerCameraName.value = currentRef;
+      }
+      viewerCameraInput.click();
+    });
+
+    viewerCameraInput.addEventListener("change", async e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const key = cleanCameraPhotoName(viewerCameraName.value, activePhotoRef);
+      viewerCameraName.value = key;
+      try {
+        const compressed = await compressCameraFileToDataUrl(file);
+        photoMap[key] = compressed;
+        savePhotoMap();
+        const item = activeItemId ? state.items.find(i => i.id === activeItemId) : null;
+        if (item && currentRef && currentRef !== key && !/^FOTO_\d+$/i.test(currentRef)) {
+          renameItemPhotoRef(item, currentRef, key);
+        } else if (item && !currentRef) {
+          if (!item.photo) item.photo = key;
+          else {
+            if (!Array.isArray(item.extraPhotos)) item.extraPhotos = [];
+            item.extraPhotos.push(key);
+          }
+          saveState();
+          activeGalleryPhotos = extractPhotos(item);
+          activeGalleryIndex = Math.max(0, activeGalleryPhotos.indexOf(key));
+          activePhotoRef = key;
+        } else {
+          if (!activeGalleryPhotos.length) {
+            activeGalleryPhotos = [key];
+            activeGalleryIndex = 0;
+          } else if (!activeGalleryPhotos.includes(key)) {
+            activeGalleryPhotos.push(key);
+            activeGalleryIndex = activeGalleryPhotos.length - 1;
+          } else {
+            activeGalleryIndex = activeGalleryPhotos.indexOf(key);
+          }
+          activePhotoRef = key;
+        }
+        lastViewerCapture = { key, dataUrl: compressed };
+        viewerDownloadCameraBtn.style.display = "inline-block";
+        viewerCameraStatus.textContent = 'Guardada "' + key + '.jpg" en local. Descárgala para subirla a fotos/.';
+        renderGalleryView();
+        renderItems();
+      } catch (err) {
+        viewerCameraStatus.textContent = "No se pudo procesar la foto de la cámara.";
+      } finally {
+        e.target.value = "";
+      }
+    });
+
+    viewerDownloadCameraBtn.addEventListener("click", () => {
+      triggerCameraJpegDownload(lastViewerCapture);
+    });
+
+    renderItems();
+  </script>
+</body>
+</html>
