@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Taller eBike — Giant Trance X + 2</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Taller eBike" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230284c7%27/%3E%3Ccircle cx=%2717%27 cy=%2742%27 r=%2710%27 fill=%27none%27 stroke=%27%23ffffff%27 stroke-width=%273.5%27/%3E%3Ccircle cx=%2747%27 cy=%2742%27 r=%2710%27 fill=%27none%27 stroke=%27%23ffffff%27 stroke-width=%273.5%27/%3E%3Cpath d=%27M17 42 L28 42 L38 27 L24 27 Z M38 27 L47 42 M28 42 L24 27 M21 23 L28 23 M36 23 L42 27%27 fill=%27none%27 stroke=%27%23ffffff%27 stroke-width=%273.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230284c7%27/%3E%3Ccircle cx=%2717%27 cy=%2742%27 r=%2710%27 fill=%27none%27 stroke=%27%23ffffff%27 stroke-width=%273.5%27/%3E%3Ccircle cx=%2747%27 cy=%2742%27 r=%2710%27 fill=%27none%27 stroke=%27%23ffffff%27 stroke-width=%273.5%27/%3E%3Cpath d=%27M17 42 L28 42 L38 27 L24 27 Z M38 27 L47 42 M28 42 L24 27 M21 23 L28 23 M36 23 L42 27%27 fill=%27none%27 stroke=%27%23ffffff%27 stroke-width=%273.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --card-2: #f1f5f9;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #0284c7;
+      --accent-dark: #0369a1;
+      --accent-ink: #ffffff;
+      --fox: #ea580c;
+      --fox-bg: #fff7ed;
+      --fox-border: #fdba74;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --border: #e2e8f0;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    :root[data-theme="beige"] {
+      --bg: #f5efe2;
+      --card: #fdfaf3;
+      --card-2: #ede3cf;
+      --text: #292218;
+      --muted: #6e5f4b;
+      --accent: #9a5b13;
+      --accent-dark: #78450c;
+      --accent-ink: #ffffff;
+      --fox-bg: #fff3e0;
+      --fox-border: #f5b971;
+      --danger-bg: #fdecec;
+      --border: #dfd2b8;
+    }
+    :root[data-theme="dark-blue"] {
+      --bg: #071326;
+      --card: #0e203d;
+      --card-2: #162e54;
+      --text: #eef6ff;
+      --muted: #9ab5d6;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --accent-ink: #041020;
+      --fox-bg: #27190e;
+      --fox-border: #9a3412;
+      --danger-bg: #2b1116;
+      --border: #1f3b68;
+    }
+    :root[data-theme="charcoal"] {
+      --bg: #111317;
+      --card: #1a1d24;
+      --card-2: #242933;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --accent-ink: #090d12;
+      --fox-bg: #261910;
+      --fox-border: #9a3412;
+      --danger-bg: #2a1215;
+      --border: #2f3642;
+    }
+    :root[data-theme="sage"] {
+      --bg: #eaf2ec;
+      --card: #f8fbf9;
+      --card-2: #dae6dd;
+      --text: #16261c;
+      --muted: #4d6656;
+      --accent: #15803d;
+      --accent-dark: #166534;
+      --accent-ink: #ffffff;
+      --fox-bg: #fff5ea;
+      --fox-border: #f4ba7c;
+      --danger-bg: #fdecec;
+      --border: #c5d6ca;
+    }
+    :root[data-theme="slate-blue"] {
+      --bg: #162233;
+      --card: #203149;
+      --card-2: #2b415e;
+      --text: #f1f5f9;
+      --muted: #adc0d8;
+      --accent: #60a5fa;
+      --accent-dark: #3b82f6;
+      --accent-ink: #0b1420;
+      --fox-bg: #2a1c12;
+      --fox-border: #b45309;
+      --danger-bg: #2d1418;
+      --border: #364f70;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      min-height: 100%;
+      height: auto;
+      overflow-x: clip;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      flex-shrink: 0;
+      z-index: 25;
+      background: var(--card);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .header-inner { max-width: 1200px; margin: 0 auto; width: 100%; }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    h1 { margin: 0; font-size: 1.2rem; font-weight: 700; color: var(--text); }
+    .sub { color: var(--muted); font-size: 0.82rem; margin-top: 2px; }
+
+    .bike-hero-wrap {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+    .bike-side-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      flex: 1 1 320px;
+    }
+    .bike-side-controls select {
+      min-width: 150px;
+      flex: 1 1 150px;
+    }
+    .bike-hero-thumb {
+      max-width: 180px;
+      max-height: 90px;
+      object-fit: contain;
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px;
+      cursor: zoom-in;
+      box-shadow: var(--shadow);
+    }
+    .bike-hero-empty {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 160px;
+      height: 44px;
+      padding: 6px 12px;
+      background: var(--card);
+      border: 1.5px dashed var(--border);
+      border-radius: 10px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .bike-hero-empty:hover { border-color: var(--accent); color: var(--accent); }
+
+    .stats { display: flex; gap: 6px; flex-wrap: wrap; font-size: 0.76rem; }
+    .pill {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 999px;
+      color: var(--text);
+      font-weight: 600;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    @media (min-width: 760px) {
+      .controls { grid-template-columns: 2.2fr 1fr 1fr auto; }
+    }
+    input, select, textarea, button {
+      font: inherit;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 11px;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.12);
+    }
+    button {
+      cursor: pointer;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 600;
+      border: 1px solid var(--accent);
+      transition: background 0.15s ease;
+    }
+    button:hover { background: var(--accent-dark); }
+    button.secondary {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    button.danger {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecaca;
+    }
+    button.fox-btn {
+      background: var(--fox);
+      color: #ffffff;
+      border-color: var(--fox);
+    }
+    button.small { padding: 6px 10px; font-size: 0.8rem; border-radius: 8px; }
+
+    main {
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 10px 14px 36px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: visible;
+    }
+    .top-fixed-zone {
+      flex-shrink: 0;
+      z-index: 24;
+    }
+    .toolbar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      box-shadow: var(--shadow);
+    }
+    .toolbar-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .file-label-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .file-label-btn input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      width: 100%;
+      height: 100%;
+      cursor: pointer;
+    }
+
+    /* Barra fija de grupos pegada arriba mientras baja la página */
+    .fixed-groups-bar {
+      position: sticky;
+      top: 0;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      padding: 6px 8px;
+      margin-bottom: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      flex-shrink: 0;
+      z-index: 30;
+      box-shadow: var(--shadow);
+    }
+    .fixed-group-btn {
+      flex: 0 0 auto;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .fixed-group-btn.active {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .scroll-stage {
+      position: relative;
+      overflow: visible;
+      padding-bottom: 48px;
+    }
+    .groups-stack {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .group-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .group-header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      user-select: none;
+    }
+    .group-section.collapsed .group-header { border-bottom: none; }
+    .group-section.collapsed .group-actions { display: none; }
+    .group-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      cursor: pointer;
+      flex: 1;
+    }
+    .chevron {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--card-2);
+      font-size: 0.82rem;
+      transition: transform 0.18s ease;
+    }
+    .group-section.collapsed .chevron { transform: rotate(-90deg); }
+    .group-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .group-body { padding: 12px; background: var(--card-2); }
+    .group-section.collapsed .group-body { display: none; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 680px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1040px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      box-shadow: var(--shadow);
+    }
+    .item.fox-card {
+      border-color: var(--fox-border);
+      background: var(--fox-bg);
+    }
+    .item-title { font-weight: 700; font-size: 0.96rem; }
+    .item-meta { font-size: 0.78rem; color: var(--muted); }
+    .item-notes { font-size: 0.84rem; white-space: pre-wrap; color: var(--text); }
+    .item-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+
+    .card-photo-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 6px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      align-items: center;
+      min-height: 92px;
+      justify-content: center;
+    }
+    .card-photo-strip img,
+    .card-photo-strip video {
+      max-height: 125px;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 7px;
+      background: #ffffff;
+      cursor: zoom-in;
+      border: 1px solid var(--border);
+    }
+    .card-photo-strip video { background: #0f172a; }
+    .media-thumb-box {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .video-badge-pill {
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      background: rgba(15, 23, 42, 0.82);
+      color: #ffffff;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+      pointer-events: none;
+    }
+
+    dialog {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--card);
+      color: var(--text);
+      max-width: 560px;
+      width: calc(100% - 24px);
+      padding: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.45); }
+    .dialog-grid { display: grid; gap: 10px; margin-top: 10px; }
+    .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+
+    @media (max-width: 640px) {
+      header {
+        padding: 7px 10px;
+      }
+      h1 {
+        font-size: 1.02rem;
+      }
+      .sub,
+      .bike-hero-wrap {
+        display: none;
+      }
+      .stats {
+        margin-top: 5px;
+        gap: 4px;
+      }
+      .pill {
+        padding: 2px 7px;
+        font-size: 0.7rem;
+      }
+      .controls {
+        margin-top: 6px;
+        gap: 6px;
+      }
+      .controls input,
+      .controls select,
+      .controls button {
+        padding: 6px 9px;
+        font-size: 0.82rem;
+      }
+      main {
+        padding: 6px 8px 8px;
+      }
+      .toolbar {
+        padding: 6px 8px;
+        margin-bottom: 6px;
+        gap: 4px;
+      }
+      .toolbar-actions {
+        gap: 4px;
+      }
+      .toolbar-actions button.small,
+      .toolbar-actions .file-label-btn {
+        padding: 4px 7px;
+        font-size: 0.72rem;
+      }
+      .fixed-groups-bar {
+        padding: 5px 6px;
+        margin-bottom: 6px;
+        gap: 5px;
+      }
+      .fixed-group-btn {
+        padding: 5px 9px;
+        font-size: 0.74rem;
+      }
+      .group-header {
+        padding: 8px 10px;
+      }
+      .group-title-wrap {
+        font-size: 0.9rem;
+      }
+      .group-body {
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-top">
+        <div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;background:var(--accent);color:#fff;">
+              <svg width="18" height="18" viewBox="0 0 64 64">
+                <circle cx="17" cy="42" r="10" fill="none" stroke="#ffffff" stroke-width="4" />
+                <circle cx="47" cy="42" r="10" fill="none" stroke="#ffffff" stroke-width="4" />
+                <path d="M17 42 L28 42 L38 27 L24 27 Z M38 27 L47 42 M28 42 L24 27 M21 23 L28 23 M36 23 L42 27" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h1>Taller eBike — Giant Trance X + 2</h1>
+          </div>
+          <div class="sub">Inventario y mantenimiento · Grupos fijos en móvil</div>
+        </div>
+        <div class="stats" id="statsPills"></div>
+      </div>
+
+      <div class="bike-hero-wrap">
+        <img id="bikeHeroImg" class="bike-hero-thumb" alt="Foto de la bicicleta" />
+        <button type="button" id="bikeHeroEmpty" class="bike-hero-empty">+ Foto bici</button>
+        <div class="bike-side-controls">
+          <select id="groupFilter" aria-label="Filtrar por grupo"></select>
+          <select id="typeFilter" aria-label="Filtrar por tipo">
+            <option value="all">Todos los tipos</option>
+            <option value="componente">Componentes</option>
+            <option value="mantenimiento">Mantenimiento</option>
+            <option value="fox">FOX Suspensión</option>
+          </select>
+          <select id="themeSelect" aria-label="Tema visual">
+            <option value="light">Claro</option>
+            <option value="beige">Beige</option>
+            <option value="sage">Salvia</option>
+            <option value="slate-blue">Azul pizarra</option>
+            <option value="dark-blue">Azul oscuro</option>
+            <option value="charcoal">Carbón</option>
+          </select>
+          <button type="button" id="addBtn">+ Nueva ficha</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="Buscar componente, par de apriete, aceite, nota..." aria-label="Buscar" />
+        <select id="sortSelect" aria-label="Ordenar">
+          <option value="default">Orden de taller</option>
+          <option value="title">Alfabético (A-Z)</option>
+          <option value="group">Por grupo</option>
+        </select>
+        <button type="button" class="secondary" id="clearFiltersBtn">Limpiar filtros</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="top-fixed-zone">
+      <div class="toolbar">
+        <div id="statusSummary">Cargando inventario...</div>
+        <div class="toolbar-actions">
+          <button type="button" class="secondary small" id="expandAllBtn">Expandir todo</button>
+          <button type="button" class="secondary small" id="collapseAllBtn">Plegar todo</button>
+          <button type="button" class="secondary small" id="exportJsonBtn">Exportar JSON</button>
+          <label class="file-label-btn">
+            Importar JSON
+            <input type="file" id="importJsonInput" accept=".json,application/json" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Barra fija de grupos que no hace scroll -->
+      <div id="fixedGroupsBar" class="fixed-groups-bar" role="tablist" aria-label="Grupos fijos"></div>
+    </div>
+
+    <div id="scrollStage" class="scroll-stage">
+      <div id="groupsContainer" class="groups-stack"></div>
+    </div>
+  </main>
+
+  <dialog id="itemDialog">
+    <form method="dialog" id="itemForm">
+      <h3 id="dialogTitle" style="margin:0;">Ficha de taller</h3>
+      <div class="dialog-grid">
+        <label>
+          Título
+          <input id="fTitle" required placeholder="Ej. Cadena Shimano XT / Purga frenos" />
+        </label>
+        <label>
+          Grupo
+          <select id="fGroup"></select>
+        </label>
+        <label>
+          Tipo
+          <select id="fType">
+            <option value="componente">Componente</option>
+            <option value="mantenimiento">Mantenimiento</option>
+            <option value="fox">FOX Suspensión</option>
+          </select>
+        </label>
+        <label>
+          Notas / Especificaciones / Pares de apriete
+          <textarea id="fNotes" rows="4" placeholder="Medidas, pares Nm, fechas, referencias..."></textarea>
+        </label>
+        <label>
+          Fotos o vídeos (se guardan en el navegador)
+          <input id="fMedia" type="file" accept="image/*,video/*" multiple />
+        </label>
+      </div>
+      <div class="dialog-actions">
+        <button type="button" class="secondary" id="cancelDialogBtn">Cancelar</button>
+        <button type="submit">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script>
+    const STORAGE_KEY = "taller_ebike_giant_trance_x_2_white_v7";
+    const GROUPS = [
+      "Cuadro y Basculante",
+      "Motor y Batería",
+      "Suspensiones FOX",
+      "Transmisión",
+      "Frenos y Discos",
+      "Ruedas y Neumáticos",
+      "Dirección y Cockpit",
+      "Tija y Sillín",
+      "Herramientas y Par",
+      "Revisiones y Notas"
+    ];
+    const DEFAULT_ITEMS = [
+      { id: "1", title: "Giant Trance X Advanced E+ 2", group: "Cuadro y Basculante", type: "componente", notes: "Motor SyncDrive Pro 2 · Cuadro carbono Maestro." },
+      { id: "2", title: "FOX FLOAT DPS EVOL Trunnion", group: "Suspensiones FOX", type: "fox", notes: "Amortiguador trasero · Kit retenes/aire 803-00-142." },
+      { id: "3", title: "Transmisión principal", group: "Transmisión", type: "mantenimiento", notes: "Revisión de desgaste de cadena, cassette, plato y cambio trasero." }
+    ];
+
+    let state = {
+      theme: "light",
+      group: "all",
+      type: "all",
+      search: "",
+      sort: "default",
+      collapsed: {},
+      bikePhoto: "",
+      items: DEFAULT_ITEMS.slice(),
+      media: {} // id -> [{ name, type, dataUrl }]
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = Object.assign({}, state, parsed, {
+            items: Array.isArray(parsed.items) && parsed.items.length ? parsed.items : DEFAULT_ITEMS.slice(),
+            collapsed: parsed.collapsed || {},
+            media: parsed.media || {}
+          });
+        }
+      } catch (e) {}
+      document.documentElement.setAttribute("data-theme", state.theme || "light");
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        alert("No se pudo guardar en localStorage (posible límite de espacio por multimedia).");
+      }
+    }
+
+    function populateGroupSelects() {
+      const filterSel = document.getElementById("groupFilter");
+      const formSel = document.getElementById("fGroup");
+      filterSel.innerHTML = '<option value="all">Todos los grupos</option>' +
+        GROUPS.map(g => `<option value="${escapeHtml(g)}">${escapeHtml(g)}</option>`).join("");
+      formSel.innerHTML = GROUPS.map(g => `<option value="${escapeHtml(g)}">${escapeHtml(g)}</option>`).join("");
+      filterSel.value = state.group;
+    }
+
+    function renderFixedGroupsBar() {
+      const bar = document.getElementById("fixedGroupsBar");
+      if (!bar) return;
+      const entries = [{ value: "all", label: "Todos" }].concat(
+        GROUPS.map(g => ({ value: g, label: g }))
+      );
+      bar.innerHTML = entries.map(entry => {
+        const active = state.group === entry.value ? " active" : "";
+        return `<button type="button" class="fixed-group-btn${active}" data-group="${escapeAttr(entry.value)}">${escapeHtml(entry.label)}</button>`;
+      }).join("");
+
+      bar.querySelectorAll(".fixed-group-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.group = btn.dataset.group;
+          document.getElementById("groupFilter").value = state.group;
+          saveState();
+          renderAll();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str || "").replace(/[&<>"']/g, s => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[s]));
+    }
+    function escapeAttr(str) {
+      return escapeHtml(str);
+    }
+
+    function getFilteredItems() {
+      const q = (state.search || "").trim().toLowerCase();
+      let list = state.items.filter(item => {
+        if (state.group !== "all" && item.group !== state.group) return false;
+        if (state.type !== "all" && item.type !== state.type) return false;
+        if (q) {
+          const hay = `${item.title} ${item.group} ${item.type} ${item.notes || ""}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      if (state.sort === "title") {
+        list = list.slice().sort((a, b) => a.title.localeCompare(b.title, "es"));
+      } else if (state.sort === "group") {
+        list = list.slice().sort((a, b) => a.group.localeCompare(b.group, "es") || a.title.localeCompare(b.title, "es"));
+      }
+      return list;
+    }
+
+    function renderMediaStrip(itemId) {
+      const files = state.media[itemId] || [];
+      if (!files.length) return "";
+      const thumbs = files.map(f => {
+        if (f.type && f.type.startsWith("video/")) {
+          return `<div class="media-thumb-box"><video src="${f.dataUrl}" muted playsinline controls></video><span class="video-badge-pill">VÍDEO</span></div>`;
+        }
+        return `<div class="media-thumb-box"><img src="${f.dataUrl}" alt="${escapeAttr(f.name || "Foto")}" /></div>`;
+      }).join("");
+      return `<div class="card-photo-strip">${thumbs}</div>`;
+    }
+
+    function renderGroups() {
+      const container = document.getElementById("groupsContainer");
+      const items = getFilteredItems();
+      const targetGroups = state.group === "all" ? GROUPS : GROUPS.filter(g => g === state.group);
+
+      container.innerHTML = targetGroups.map(groupName => {
+        const groupItems = items.filter(i => i.group === groupName);
+        if (state.group === "all" && !groupItems.length && (state.search || state.type !== "all")) {
+          return "";
+        }
+        const isCollapsed = !!state.collapsed[groupName];
+        const cardsHtml = groupItems.length
+          ? groupItems.map(item => {
+              const foxClass = item.type === "fox" ? " fox-card" : "";
+              return `
+                <article class="item${foxClass}">
+                  <div>
+                    <div class="item-title">${escapeHtml(item.title)}</div>
+                    <div class="item-meta">${escapeHtml(item.group)} · ${escapeHtml(item.type)}</div>
+                    ${item.notes ? `<div class="item-notes" style="margin-top:6px;">${escapeHtml(item.notes)}</div>` : ""}
+                    ${renderMediaStrip(item.id)}
+                  </div>
+                  <div class="item-actions">
+                    <button type="button" class="secondary small" onclick="openEditItem('${escapeAttr(item.id)}')">Editar</button>
+                    <button type="button" class="danger small" onclick="deleteItem('${escapeAttr(item.id)}')">Borrar</button>
+                  </div>
+                </article>
+              `;
+            }).join("")
+          : `<div class="item-meta">Sin fichas en este grupo todavía.</div>`;
+
+        return `
+          <section class="group-section${isCollapsed ? " collapsed" : ""}" data-group-section="${escapeAttr(groupName)}">
+            <div class="group-header">
+              <div class="group-title-wrap" onclick="toggleGroup('${escapeAttr(groupName)}')">
+                <span class="chevron">▾</span>
+                <span>${escapeHtml(groupName)}</span>
+                <span class="pill">${groupItems.length}</span>
+              </div>
+              <div class="group-actions">
+                <button type="button" class="small" onclick="openNewItem('${escapeAttr(groupName)}')">+ Añadir</button>
+              </div>
+            </div>
+            <div class="group-body">
+              <div class="grid">${cardsHtml}</div>
+            </div>
+          </section>
+        `;
+      }).join("");
+
+      document.getElementById("statsPills").innerHTML = `
+        <span class="pill">Grupos: ${GROUPS.length}</span>
+        <span class="pill">Fichas: ${state.items.length}</span>
+        <span class="pill">Mostradas: ${items.length}</span>
+      `;
+      document.getElementById("statusSummary").textContent =
+        state.group === "all" ? `Mostrando ${items.length} de ${state.items.length} fichas` : `Grupo: ${state.group} (${items.length})`;
+    }
+
+    function renderBikePhoto() {
+      const img = document.getElementById("bikeHeroImg");
+      const emptyBtn = document.getElementById("bikeHeroEmpty");
+      if (state.bikePhoto) {
+        img.src = state.bikePhoto;
+        img.style.display = "block";
+        emptyBtn.style.display = "none";
+      } else {
+        img.style.display = "none";
+        emptyBtn.style.display = "inline-flex";
+      }
+    }
+
+    function renderAll() {
+      document.getElementById("themeSelect").value = state.theme;
+      document.getElementById("groupFilter").value = state.group;
+      document.getElementById("typeFilter").value = state.type;
+      document.getElementById("sortSelect").value = state.sort;
+      document.getElementById("searchInput").value = state.search;
+      renderBikePhoto();
+      renderFixedGroupsBar();
+      renderGroups();
+    }
+
+    window.toggleGroup = function(groupName) {
+      state.collapsed[groupName] = !state.collapsed[groupName];
+      saveState();
+      renderGroups();
+    };
+
+    let editingId = null;
+    window.openNewItem = function(defaultGroup) {
+      editingId = null;
+      document.getElementById("dialogTitle").textContent = "Nueva ficha de taller";
+      document.getElementById("fTitle").value = "";
+      document.getElementById("fGroup").value = defaultGroup || (state.group !== "all" ? state.group : GROUPS[0]);
+      document.getElementById("fType").value = "componente";
+      document.getElementById("fNotes").value = "";
+      document.getElementById("fMedia").value = "";
+      document.getElementById("itemDialog").showModal();
+    };
+
+    window.openEditItem = function(id) {
+      const item = state.items.find(x => x.id === id);
+      if (!item) return;
+      editingId = id;
+      document.getElementById("dialogTitle").textContent = "Editar ficha";
+      document.getElementById("fTitle").value = item.title;
+      document.getElementById("fGroup").value = item.group;
+      document.getElementById("fType").value = item.type || "componente";
+      document.getElementById("fNotes").value = item.notes || "";
+      document.getElementById("fMedia").value = "";
+      document.getElementById("itemDialog").showModal();
+    };
+
+    window.deleteItem = function(id) {
+      if (!confirm("¿Eliminar esta ficha?")) return;
+      state.items = state.items.filter(x => x.id !== id);
+      delete state.media[id];
+      saveState();
+      renderAll();
+    };
+
+    document.getElementById("cancelDialogBtn").addEventListener("click", () => {
+      document.getElementById("itemDialog").close();
+    });
+
+    document.getElementById("itemForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const title = document.getElementById("fTitle").value.trim();
+      const group = document.getElementById("fGroup").value;
+      const type = document.getElementById("fType").value;
+      const notes = document.getElementById("fNotes").value.trim();
+      const files = Array.from(document.getElementById("fMedia").files || []);
+
+      const id = editingId || String(Date.now());
+      if (files.length) {
+        const existing = state.media[id] || [];
+        for (const file of files) {
+          const dataUrl = await new Promise((resolve, reject) => {
+            const reader = new FileReader();
+            reader.onload = () => resolve(reader.result);
+            reader.onerror = reject;
+            reader.readAsDataURL(file);
+          });
+          existing.push({ name: file.name, type: file.type, dataUrl });
+        }
+        state.media[id] = existing;
+      }
+
+      if (editingId) {
+        const idx = state.items.findIndex(x => x.id === editingId);
+        if (idx !== -1) {
+          state.items[idx] = { id, title, group, type, notes };
+        }
+      } else {
+        state.items.unshift({ id, title, group, type, notes });
+      }
+
+      saveState();
+      document.getElementById("itemDialog").close();
+      renderAll();
+    });
+
+    document.getElementById("addBtn").addEventListener("click", () => openNewItem());
+    document.getElementById("groupFilter").addEventListener("change", (e) => {
+      state.group = e.target.value;
+      saveState();
+      renderAll();
+    });
+    document.getElementById("typeFilter").addEventListener("change", (e) => {
+      state.type = e.target.value;
+      saveState();
+      renderGroups();
+    });
+    document.getElementById("sortSelect").addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      saveState();
+      renderGroups();
+    });
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      renderGroups();
+    });
+    document.getElementById("themeSelect").addEventListener("change", (e) => {
+      state.theme = e.target.value;
+      document.documentElement.setAttribute("data-theme", state.theme);
+      saveState();
+    });
+    document.getElementById("clearFiltersBtn").addEventListener("click", () => {
+      state.group = "all";
+      state.type = "all";
+      state.search = "";
+      state.sort = "default";
+      saveState();
+      renderAll();
+    });
+    document.getElementById("expandAllBtn").addEventListener("click", () => {
+      state.collapsed = {};
+      saveState();
+      renderGroups();
+    });
+    document.getElementById("collapseAllBtn").addEventListener("click", () => {
+      GROUPS.forEach(g => { state.collapsed[g] = true; });
+      saveState();
+      renderGroups();
+    });
+    document.getElementById("exportJsonBtn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify({ items: state.items, collapsed: state.collapsed, theme: state.theme }, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "taller-ebike-backup.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+    document.getElementById("importJsonInput").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const data = JSON.parse(reader.result);
+          if (Array.isArray(data.items)) {
+            state.items = data.items;
+          }
+          if (data.collapsed) state.collapsed = data.collapsed;
+          if (data.theme) {
+            state.theme = data.theme;
+            document.documentElement.setAttribute("data-theme", state.theme);
+          }
+          saveState();
+          renderAll();
+          alert("JSON importado correctamente.");
+        } catch (err) {
+          alert("El archivo JSON no es válido.");
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    document.getElementById("bikeHeroEmpty").addEventListener("click", () => {
+      const input = document.createElement("input");
+      input.type = "file";
+      input.accept = "image/*";
+      input.onchange = () => {
+        const f = input.files && input.files[0];
+        if (!f) return;
+        const r = new FileReader();
+        r.onload = () => {
+          state.bikePhoto = r.result;
+          saveState();
+          renderBikePhoto();
+        };
+        r.readAsDataURL(f);
+      };
+      input.click();
+    });
+
+    loadState();
+    populateGroupSelects();
+    renderAll();
+  </script>
+</body>
+</html>
